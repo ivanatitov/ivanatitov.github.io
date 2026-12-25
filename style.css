@@ -683,26 +683,20 @@ main {
 
 /* JOIN PAGE NOTICE */
 .join-notice {
-  background: #fef2f2;
-  border: 1px solid #fecaca;
-  border-left: 4px solid #b91c1c;
-  border-radius: 6px;
-  padding: 1rem 1.25rem;
-  margin: -0.75rem 0 1.5rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--award);
+  border-radius: 4px;
+  padding: 0.6rem 0.9rem;
+  margin: -1rem 0 1.5rem;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--text-muted);
 }
 
-.join-notice-label {
-  font-size: 0.75rem;
+.join-notice strong {
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: #b91c1c;
-  margin-bottom: 0.4rem;
-}
-
-.join-notice p {
-  font-size: 0.9rem;
-  color: var(--text-body);
+  color: var(--text);
 }
 
 .students-list {
