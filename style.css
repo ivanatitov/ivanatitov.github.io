@@ -681,29 +681,28 @@ main {
   text-decoration-color: var(--accent);
 }
 
-/* PROSPECTIVE STUDENTS CALLOUT */
-.students-callout {
-  background: #eff6ff;
-  border: 1px solid #bfdbfe;
-  border-left: 4px solid var(--accent);
+/* JOIN PAGE NOTICE */
+.join-notice {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-left: 4px solid #b91c1c;
   border-radius: 6px;
-  padding: 1.1rem 1.25rem;
-  margin: 0.25rem 0 1.75rem;
+  padding: 1rem 1.25rem;
+  margin: -0.75rem 0 1.5rem;
 }
 
-.students-callout-label {
+.join-notice-label {
   font-size: 0.75rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--accent);
-  margin-bottom: 0.5rem;
+  color: #b91c1c;
+  margin-bottom: 0.4rem;
 }
 
-.students-callout p {
+.join-notice p {
   font-size: 0.9rem;
   color: var(--text-body);
-  margin-bottom: 0.6rem !important;
 }
 
 .students-list {
